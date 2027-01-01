@@ -17,3 +17,4 @@ jobs:
           name: LECC-VST3
           path: build/LeccRMS_artefacts/Release/VST3/
           if-no-files-found: error
+          # compilar
